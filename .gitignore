@@ -1,0 +1,20 @@
+# Private Wi-Fi credentials / device-specific settings
+**/secrets.h
+**/credentials.h
+.env
+.env.*
+!.env.example
+
+# Build output and IDE generated files
+build/
+.pio/
+.vscode/
+*.bin
+*.elf
+*.map
+*.o
+*.pyc
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
